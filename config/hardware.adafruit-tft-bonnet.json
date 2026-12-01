@@ -15,7 +15,6 @@
   "joystick": {
     "type": "digital_gpio_4way",
     "pin_up": 17,
-    "pin_down": 22,
     "pin_left": 27,
     "pin_right": 23,
     "pin_center": 4

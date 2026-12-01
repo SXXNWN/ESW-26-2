@@ -6,6 +6,7 @@ __pycache__/
 venv/
 .runtime/
 artifacts/
+tests/
 *.md
 .DS_Store
 *.log

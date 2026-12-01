@@ -16,7 +16,7 @@ def validate_hardware_config(path: Path) -> dict[str, Any]:
         data = json.loads(path.read_text(encoding="utf-8"))
         lcd, joystick, buttons = data["lcd"], data["joystick"], data["buttons"]
         pins = [lcd[name] for name in ("spi_bus", "spi_device", "pin_cs", "pin_dc", "pin_reset", "pin_backlight")]
-        pins += [joystick[name] for name in ("pin_up", "pin_down", "pin_left", "pin_right", "pin_center")]
+        pins += [joystick[name] for name in ("pin_up", "pin_left", "pin_right", "pin_center")]
         pins += [buttons[name] for name in ("pin_a", "pin_b")]
         valid = (
             lcd["controller"] == "ST7789V"
@@ -48,7 +48,6 @@ class RaspberryPiInput:
             "left": int(joystick["pin_left"]),
             "right": int(joystick["pin_right"]),
             "up": int(joystick["pin_up"]),
-            "down": int(joystick["pin_down"]),
             "start": int(joystick["pin_center"]),
             "action_a": int(buttons["pin_a"]),
             "action_b": int(buttons["pin_b"]),
@@ -65,7 +64,6 @@ class RaspberryPiInput:
             left=pressed("left"),
             right=pressed("right"),
             up=pressed("up"),
-            down=pressed("down"),
             action_a=pressed("action_a"),
             action_b=pressed("action_b"),
             start=pressed("start"),

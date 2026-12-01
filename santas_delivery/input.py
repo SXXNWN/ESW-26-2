@@ -1,7 +1,7 @@
 from dataclasses import dataclass
 
 
-BUTTONS = ("left", "right", "up", "down", "action_a", "action_b", "start")
+BUTTONS = ("left", "right", "up", "action_a", "action_b", "start")
 
 
 @dataclass(frozen=True)
@@ -9,7 +9,6 @@ class InputFrame:
     left: bool = False
     right: bool = False
     up: bool = False
-    down: bool = False
     action_a: bool = False
     action_b: bool = False
     start: bool = False

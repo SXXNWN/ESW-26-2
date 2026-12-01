@@ -13,28 +13,23 @@ class Player:
     facing: int = 1
     hp: int = 3
     on_ground: bool = True
-    crouching: bool = False
     invulnerable: float = 0.0
     attack_cooldown: float = 0.0
 
     @property
     def hitbox(self) -> Rect:
-        if self.crouching:
-            return Rect(self.x + 6, self.y + 15, 20, 17)
         return Rect(self.x + 6, self.y + 3, 20, 29)
 
     def update(self, controls: InputFrame, dt: float, ground_y: float, world_width: float) -> None:
         self.invulnerable = max(0.0, self.invulnerable - dt)
         self.attack_cooldown = max(0.0, self.attack_cooldown - dt)
-        self.crouching = controls.down and self.on_ground
 
         direction = int(controls.right) - int(controls.left)
         if direction:
             self.facing = direction
-        target = direction * PLAYER_SPEED * (0.42 if self.crouching else 1.0)
-        self.vx = target
+        self.vx = direction * PLAYER_SPEED
 
-        if controls.pressed("up") and self.on_ground and not self.crouching:
+        if controls.pressed("up") and self.on_ground:
             self.vy = PLAYER_JUMP_SPEED
             self.on_ground = False
 
