@@ -70,11 +70,10 @@ class Renderer:
             self._paste_world(frame, self.assets.get(top_tile), x, stage.ground_y, game)
             for y in range(stage.ground_y + 16, 216, 16):
                 self._paste_world(frame, self.assets.get(fill_tile), x, y, game)
-        decor_name = "decor/fence.png" if boss_stage else "decor/streetlamp.png"
-        decor_step = 256 if boss_stage else 208
-        decor_y = stage.ground_y - self.assets.get(decor_name).height
-        for x in range(96, stage.world_width, decor_step):
-            self._paste_world(frame, self.assets.get(decor_name), x, decor_y, game)
+        if boss_stage:
+            fence = self.assets.get("decor/fence.png")
+            for x in range(96, stage.world_width, 256):
+                self._paste_world(frame, fence, x, stage.ground_y - fence.height, game)
         for chimney in stage.chimneys:
             name = "objects/chimney_delivered.png" if chimney.delivered else "objects/chimney_unfilled.png"
             self._paste_world(frame, self.assets.get(name), chimney.x, chimney.y, game)

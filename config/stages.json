@@ -10,9 +10,11 @@
       "chimneys": [80, 224, 368, 512, 656, 800, 944, 1088, 1232, 1376],
       "enemies": [
         {"type": "walker", "x": 260, "y": 152, "patrol_min_x": 238, "patrol_max_x": 288, "hp": 2},
-        {"type": "ranged", "x": 580, "y": 152, "patrol_min_x": 574, "patrol_max_x": 610, "hp": 2},
-        {"type": "walker", "x": 925, "y": 152, "patrol_min_x": 900, "patrol_max_x": 960, "hp": 2},
-        {"type": "ranged", "x": 1300, "y": 152, "patrol_min_x": 1290, "patrol_max_x": 1320, "hp": 2}
+        {"type": "ranged", "x": 340, "y": 152, "patrol_min_x": 324, "patrol_max_x": 356, "hp": 2},
+        {"type": "ranged", "x": 640, "y": 152, "patrol_min_x": 624, "patrol_max_x": 656, "hp": 2},
+        {"type": "ranged", "x": 940, "y": 152, "patrol_min_x": 924, "patrol_max_x": 956, "hp": 2},
+        {"type": "walker", "x": 1060, "y": 152, "patrol_min_x": 1040, "patrol_max_x": 1080, "hp": 2},
+        {"type": "ranged", "x": 1240, "y": 152, "patrol_min_x": 1224, "patrol_max_x": 1256, "hp": 2}
       ],
       "crates": [410, 1360],
       "boss": null
@@ -27,7 +29,10 @@
       "final_chimney": 1682,
       "enemies": [
         {"type": "walker", "x": 272, "y": 152, "patrol_min_x": 250, "patrol_max_x": 302, "hp": 2},
-        {"type": "ranged", "x": 656, "y": 152, "patrol_min_x": 636, "patrol_max_x": 692, "hp": 2}
+        {"type": "ranged", "x": 340, "y": 152, "patrol_min_x": 324, "patrol_max_x": 356, "hp": 2},
+        {"type": "ranged", "x": 640, "y": 152, "patrol_min_x": 624, "patrol_max_x": 656, "hp": 2},
+        {"type": "ranged", "x": 940, "y": 152, "patrol_min_x": 924, "patrol_max_x": 956, "hp": 2},
+        {"type": "ranged", "x": 1240, "y": 152, "patrol_min_x": 1224, "patrol_max_x": 1256, "hp": 2}
       ],
       "crates": [448],
       "boss": {

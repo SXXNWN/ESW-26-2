@@ -63,7 +63,7 @@ class Projectile:
     vx: float
     owner: str
     size: int = 8
-    life: float = 4.0
+    life: float = 2.0
 
     @property
     def hitbox(self) -> Rect:

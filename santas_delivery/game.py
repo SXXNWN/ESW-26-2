@@ -191,7 +191,7 @@ class Game:
                     direction * 115.0,
                     "boss",
                     size=16,
-                    life=5.0,
+                    life=2.0,
                 )
             )
 
